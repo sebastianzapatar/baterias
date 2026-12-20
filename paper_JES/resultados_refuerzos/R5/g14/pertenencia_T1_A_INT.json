@@ -1,9 +1,0 @@
-{
-  "Pertenencia": "OK",
-  "Pertenencia_benchmark": "OPT_AB",
-  "Pertenencia_dif_objetivo_USD": 0.0008901329711079597,
-  "Pertenencia_tolerancia_USD": 0.7959672094566036,
-  "Pertenencia_error_flujos": 1.0000005090660125e-07,
-  "Pertenencia_banda": 1e-07,
-  "Pertenencia_segundos": 2.5700623750000204
-}

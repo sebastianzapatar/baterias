@@ -1,4 +1,4 @@
-# Journal article: additional experiments and figures
+# Journal of Energy Storage article: additional experiments and figures
 
 Material for a journal article on the dispatch of an industrial behind-the-meter
 PV–battery system with on-site gas units. The base study (rules, annual MILP
@@ -15,14 +15,12 @@ tables of its supplementary material. The manuscript itself is not included.
 | `scripts/r1_horizonte_rodante.py` | R1: rolling-horizon MILP (RH-24, RH-24S, RH-48) on C280 |
 | `scripts/r23_sensibilidades.py` | R2: gas price (12, 16, 24 USD/MMBtu); R3: start-up charge (0, 500, 1,000 USD) |
 | `scripts/r4_mpc_pronosticos.py` | R4: 48-h model predictive control (MPC-48) with forecasts ranging from perfect foresight to persistence (α = 0–1); hourly or daily re-optimization |
-| `scripts/r5_vpn_gas.py` | R5: 20-year NPV of C280 with gas at 12, 14 and 16 USD/MMBtu for PV-only, SC, DM and OPT-B |
-| `scripts/r5_figura_tabla.py` | R5 figure (incremental NPV versus gas price) and supplementary table |
 | `scripts/correr_refuerzos.py` | Runs each R1–R3 case in a separate process; skips cases already saved |
 | `scripts/consolidar_refuerzos.py` | Consolidates R1–R4 into CSV files and `RESUMEN.md` |
 | `scripts/figuras_jes.py` | Article figures and graphical abstract (PDF and PNG) |
 | `scripts/suplementario_jes.py` | LaTeX tables and Fig. S1 of the supplementary material |
 | `fuentes/` | Aggregated base-study tables used by the figures (factorial distances, NPV summary) |
-| `resultados_refuerzos/` | R1–R5 results: hourly trajectories (`.npz`), per-case metadata (`.json`) and `consolidado/*.csv` |
+| `resultados_refuerzos/` | R1–R4 results: hourly trajectories (`.npz`), per-case metadata (`.json`) and `consolidado/*.csv` |
 
 Base levels (gas at 20 USD/MMBtu, start-up charge of 100 USD) are read from the
 closed run `resultados_correccion_numerica/20260920/` and are not recomputed.
@@ -63,16 +61,7 @@ the runner uses to limit memory. From the repository root:
 .venv/bin/python paper_JES/scripts/r4_mpc_pronosticos.py --caso 1 T0 --ejecucion horario
 ```
 
-```sh
-# R5: check against the closed base run, recompute the NPVs from the saved dispatches, redraw the figure
-.venv/bin/python paper_JES/scripts/r5_vpn_gas.py --etapa probar
-.venv/bin/python paper_JES/scripts/r5_vpn_gas.py --etapa consolidar
-.venv/bin/python paper_JES/scripts/r5_figura_tabla.py
-```
-
-`r5_vpn_gas.py --etapa correr` dispatches the 480 annuities and the six
-grid-plus-gas baselines (about 50 min with 4 MILP and 3 light processes) and
-skips those already saved. `correr_refuerzos.py` reruns the full R1–R3 set (90 annual trajectories; the
+`correr_refuerzos.py` reruns the full R1–R3 set (90 annual trajectories; the
 annual benchmarks use HiGHS with a 600 s limit, so it takes several hours).
 Because it skips cases already present in `resultados_refuerzos/`, move that
 folder first to recompute everything. Outputs go to `paper_JES/manuscript/` and
