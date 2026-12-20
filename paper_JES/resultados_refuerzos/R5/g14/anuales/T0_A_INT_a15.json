@@ -1,0 +1,23 @@
+{
+  "Senal": "T0",
+  "Caso": "A_INT",
+  "Anio": 15,
+  "Escala_PV": 0.9322301194154049,
+  "Origen": "R5",
+  "Segundos": 1.0757867919999171,
+  "Estado": "OK",
+  "Condicion": "politica/CONVERGE",
+  "Cota_USD": NaN,
+  "Brecha_solver": NaN,
+  "SHA256_npz": "bdcc1eb8f1929c1bfaa13b59e3cbf6a2109cadc7fe7e8219cc733c15e9ffdfb3",
+  "Costo_operativo_USD": 4187679.7550138263,
+  "Gas_USD": 4401219.344557932,
+  "CVOM_USD": 328286.3159008453,
+  "Compras_red_USD": 510473.8043815798,
+  "Arranques_USD": 93300.0,
+  "Ingreso_exportacion_USD": 1145599.709826531,
+  "Arranques": 933,
+  "Descarga_MWh": 62574.52704140042,
+  "PV_MWh": 147984.6003262577,
+  "Cierre_SOC_MWh": 0.0
+}

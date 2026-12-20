@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-12-20 08:25:59",
+  "gases": [
+    12,
+    14,
+    16
+  ],
+  "casos": [
+    "RED_TERMICA",
+    "PV_SIN_BESS",
+    "A_INT",
+    "B_INT",
+    "OPT_AB"
+  ],
+  "segundos": 120.0,
+  "segundos_anio1": 600.0,
+  "brecha": 0.001,
+  "procesos": {
+    "mip": 4,
+    "ligeros": 3
+  },
+  "codigo": {
+    "termica_vpn.py": "53bbcbf20ba594defdfae83eaa4638b765e4a3ecf990f1e876a8bc35ada8d6d9",
+    "termica_politicas.py": "ebf92a0af03ec03c1460c550bd6bf82c3ea68057737b0725a760caa34fe6bc11",
+    "termica_reglas.py": "c7d4a236d77b920a14f7a6144a2573644ddcf6c9aca7ee66d4460fd00eca8de6",
+    "termica_pypsa.py": "e162179950bf068363eefb926304b4065d9ba29a9c8066fd8c12aff0f5d4579b",
+    "termica_cf.py": "96b5ddf247e568ace7545578db3155ca073bf259517ef88a02537ea1fa58f10a",
+    "termica_dp_acelerada.py": "3c3681f023e60df8ab96a3809173f7f159869888f4725c7438bc39e9825b12e9",
+    "termica.py": "97f256458d3e4ed07d2ea727a2ad1ffb8b3bc5466d2393fa34e1acd2618d964e",
+    "termica_factorial.py": "e5f3ff816a589a1fc628b5dab7474fa0a31e68a21a44acd507f5db7d5538fcee",
+    "termica_politicas_ciclica.py": "a9404c45099df502bf95eabb6a537fc38831280085f40beec6d7f89868d5dd22",
+    "costos.py": "1f2727bcc22dc9135daa2cbfed8ea3e745940096480dc63f678396e26c32ec93",
+    "r5_vpn_gas.py": "f85c0530df998476a788aa8456663ed47675182844d06d848399c7259556c3d4",
+    "comun.py": "fe56fb7cf40da44de37348d729ef12c975f44d99e74f58e0d33bc0918da9ae67"
+  }
+}

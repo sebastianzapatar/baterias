@@ -1,0 +1,23 @@
+{
+  "Senal": "T0",
+  "Caso": "PV_SIN_BESS",
+  "Anio": 19,
+  "Escala_PV": 0.9137248860125932,
+  "Origen": "R5",
+  "Segundos": 6.560494750000089,
+  "Estado": "OK",
+  "Condicion": "DP/optimo",
+  "Cota_USD": 10292243.14873697,
+  "Brecha_solver": 0.0,
+  "SHA256_npz": "bcf6ee1299ce90b2e9c2ee043f6652b6a0214d33b4733be053e3239afb20cb14",
+  "Costo_operativo_USD": 10292243.148736939,
+  "Gas_USD": 13209547.308362804,
+  "CVOM_USD": 973339.8199691749,
+  "Compras_red_USD": 241211.6486112418,
+  "Arranques_USD": 104400.0,
+  "Ingreso_exportacion_USD": 4236255.628206283,
+  "Arranques": 1044,
+  "Descarga_MWh": 0.0,
+  "PV_MWh": 145047.03210997168,
+  "Cierre_SOC_MWh": 0.0
+}

@@ -1,0 +1,23 @@
+{
+  "Senal": "T0",
+  "Caso": "OPT_AB",
+  "Anio": 5,
+  "Escala_PV": 0.980149500625,
+  "Origen": "R5",
+  "Segundos": 121.71581924999987,
+  "Estado": "OK",
+  "Condicion": "ok/time_limit",
+  "Cota_USD": 2855021.062814761,
+  "Brecha_solver": 0.0021373262382319252,
+  "SHA256_npz": "5de8efc1effe3142de8bf1a31582fc9e3ff4efdcfeb43f105a92971788756551",
+  "Costo_operativo_USD": 2861136.244381032,
+  "Gas_USD": 4996943.778318795,
+  "CVOM_USD": 346695.0267459183,
+  "Compras_red_USD": 8432.032943011336,
+  "Arranques_USD": 40800.0,
+  "Ingreso_exportacion_USD": 2531734.593626693,
+  "Arranques": 408,
+  "Descarga_MWh": 59191.01180433366,
+  "PV_MWh": 155591.44581268163,
+  "Cierre_SOC_MWh": 0.0
+}

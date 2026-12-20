@@ -1,0 +1,23 @@
+{
+  "Senal": "T1",
+  "Caso": "B_INT",
+  "Anio": 20,
+  "Escala_PV": 0.9091562615825302,
+  "Origen": "R5",
+  "Segundos": 8.656309333000081,
+  "Estado": "OK",
+  "Condicion": "politica/CONVERGE",
+  "Cota_USD": NaN,
+  "Brecha_solver": NaN,
+  "SHA256_npz": "2b3f854a673b2ab680ce15a371500de6849db6c0c6e8918c1534822d09eeaa45",
+  "Costo_operativo_USD": 5060212.351094859,
+  "Gas_USD": 5100289.939858703,
+  "CVOM_USD": 309136.36086259,
+  "Compras_red_USD": 783698.6634154227,
+  "Arranques_USD": 46500.0,
+  "Ingreso_exportacion_USD": 1179412.6130418568,
+  "Arranques": 465,
+  "Descarga_MWh": 59306.69123964966,
+  "PV_MWh": 144321.7969494218,
+  "Cierre_SOC_MWh": 0.0
+}
